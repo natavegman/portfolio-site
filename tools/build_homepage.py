@@ -35,6 +35,11 @@ for el in s.select('.lang-en-only'):el['style']='display:none'
 for el in s.select('.lang-btn'):
  el['class']=['lang-btn']+(['active'] if el['data-lang']=='ru' else [])
 s.select_one('[data-i18n="navBlog"]')['href']='/blog/'
+# Homepage case links must remain in the same language after regeneration.
+for key in ('navProjects','hotelCaseLink','b2bCaseLink'):
+ el=s.select_one(f'[data-i18n="{key}"]')
+ el['href']='/ru'+el['href']
+
 title='Ната Вегман — автоматизация бизнеса с ИИ и ИТ-архитектура'
 desc='Проектирую ИИ-агентов, интеграции и системы знаний для рабочих процессов бизнеса. Кейсы внедрения, архитектура и инженерные заметки.'
 s.title.string=title

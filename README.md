@@ -44,3 +44,10 @@ verified separately by the site owner; submit `/sitemap.xml` there.
 
 Publication refuses tracked local changes and unpushed commits rather than
 resetting them. Use the portfolio-site deploy key only, never another project's token.
+
+## Project discoverability
+
+The English and Russian project indexes are at `/projects/` and `/ru/projects/`.
+Keep each case's canonical URL, reciprocal language links, homepage/index links, and
+`sitemap-projects.xml` in sync. Register that sitemap separately in Search Console:
+the blog publisher regenerates `sitemap.xml` and `robots.txt` from the article catalog.

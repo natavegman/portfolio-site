@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://vegman.dev/projects/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vegman.dev/projects/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://vegman.dev/ru/projects/"/>
+  </url>
+  <url>
+    <loc>https://vegman.dev/ru/projects/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vegman.dev/projects/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://vegman.dev/ru/projects/"/>
+  </url>
+  <url>
+    <loc>https://vegman.dev/projects/b2b-research-automation/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vegman.dev/projects/b2b-research-automation/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://vegman.dev/ru/projects/b2b-research-automation/"/>
+  </url>
+  <url>
+    <loc>https://vegman.dev/ru/projects/b2b-research-automation/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vegman.dev/projects/b2b-research-automation/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://vegman.dev/ru/projects/b2b-research-automation/"/>
+  </url>
+  <url>
+    <loc>https://vegman.dev/projects/hotel-ai-assistant/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vegman.dev/projects/hotel-ai-assistant/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://vegman.dev/ru/projects/hotel-ai-assistant/"/>
+  </url>
+  <url>
+    <loc>https://vegman.dev/ru/projects/hotel-ai-assistant/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vegman.dev/projects/hotel-ai-assistant/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://vegman.dev/ru/projects/hotel-ai-assistant/"/>
+  </url>
+</urlset>
