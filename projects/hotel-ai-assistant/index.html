@@ -15,26 +15,103 @@
   <meta property="og:url" content="https://vegman.dev/projects/hotel-ai-assistant/">
   <meta property="og:image" content="https://vegman.dev/og-image.png">
   <link rel="icon" href="/favicon.ico">
-  <link rel="stylesheet" href="/projects/style.css">
+  <!-- shared:assets -->
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/theme.css?v=portfolio-projects-20261201" />
+  <script>
+    /* тема: сохраненный выбор, иначе системная; ключ общий с блогом, как preferredLang */
+    (function(){var t;try{t=localStorage.getItem('preferredTheme')}catch(e){}
+    if(!t)t=matchMedia('(prefers-color-scheme: light)').matches?'light':'dark';
+    document.documentElement.dataset.theme=t})();
+    function toggleTheme(){var r=document.documentElement,t=r.dataset.theme==='light'?'dark':'light';
+    r.dataset.theme=t;try{localStorage.setItem('preferredTheme',t)}catch(e){}}
+  </script>
+<!-- /shared:assets -->
 </head>
 <body class="project-page">
-  <nav><a href="/">VEGMAN DEV</a><a href="/projects/">All projects</a><a href="/ru/projects/hotel-ai-assistant/" lang="ru" hreflang="ru">Русский</a></nav>
+  <!-- shared:nav -->
+<nav id="navbar">
+  <a href="/" class="nav-logo">vegman.dev</a>
+  <ul class="nav-links">
+    <li><a href="/#featured"  data-i18n="navWork">Work</a></li>
+    <li><a href="/projects/" data-i18n="navProjects">Projects</a></li>
+    <li><a href="/#skills"    data-i18n="navSkills">Skills</a></li>
+    <li><a href="/#about"     data-i18n="navAbout">About</a></li>
+    <li><a href="/en/blog/"     data-i18n="navBlog">Blog</a></li>
+    <li><a href="#contact"   data-i18n="navContact">Contact</a></li>
+  </ul>
+  <div class="lang-switcher">
+    <a class="lang-btn active" data-lang="en" href="/projects/hotel-ai-assistant/" hreflang="en">EN</a>
+    <a class="lang-btn" data-lang="ru" href="/ru/projects/hotel-ai-assistant/" hreflang="ru">RU</a>
+  </div>
+  <button type="button" class="theme-btn" onclick="toggleTheme()" aria-label="Theme">
+    <svg class="sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+    <svg class="moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+  </button>
+</nav>
+<!-- /shared:nav -->
   <main>
-    <header class="intro"><div class="eyebrow">Hospitality · AI assistant</div><h1>AI assistant for hotels and apart-hotels</h1><p>I designed a Telegram assistant for an apart-hotel network that helps guests get answers and staff handle requests without re-entering the same details.</p></header>
-    <section class="section" aria-labelledby="details">
-      <h2 id="details">How it works</h2>
-      <div class="grid">
-      <article class="card"><h3>What it handles</h3><p>The assistant answers common questions from a knowledge base and separates guest and staff workflows. Staff can receive reports as text, photos or voice messages.</p></article>
-      <article class="card"><h3>How a maintenance report flows</h3><p>A guest flags an issue in Telegram. Voice is transcribed, photos can help identify the issue, and the assistant can create a maintenance ticket in the connected system so the team can follow up.</p></article>
-      <article class="card"><h3>How it fits existing operations</h3><p>The backend uses Python and FastAPI and connects to Bnovo PMS. The design combines a knowledge base, image analysis and speech transcription rather than asking a general chatbot to handle every task.</p></article>
+    <section class="project-intro" aria-labelledby="project-title">
+      <p class="hero-eyebrow">Hospitality · AI assistant</p>
+      <h1 class="section-title" id="project-title">AI assistant for hotels and apart-hotels</h1>
+      <p class="section-desc">I designed a Telegram assistant for an apart-hotel network that helps guests get answers and staff handle requests without re-entering the same details.</p>
+      <a class="btn btn-primary" href="#contact">Get in touch</a>
+    </section>
+    <section aria-labelledby="details">
+      <h2 class="section-title" id="details">How it works</h2>
+      <div class="projects-grid">
+        <article class="project-card">
+          <div class="project-header" aria-hidden="true"><span class="project-icon"></span></div>
+          <h3 class="project-name">What it handles</h3>
+          <p class="project-desc">The assistant answers common questions from a knowledge base and separates guest and staff workflows. Staff can receive reports as text, photos or voice messages.</p>
+        </article>
+        <article class="project-card">
+          <div class="project-header" aria-hidden="true"><span class="project-icon"></span></div>
+          <h3 class="project-name">How a maintenance report flows</h3>
+          <p class="project-desc">A guest flags an issue in Telegram. Voice is transcribed, photos can help identify the issue, and the assistant can create a maintenance ticket in the connected system so the team can follow up.</p>
+        </article>
+        <article class="project-card">
+          <div class="project-header" aria-hidden="true"><span class="project-icon"></span></div>
+          <h3 class="project-name">How it fits existing operations</h3>
+          <p class="project-desc">The backend uses Python and FastAPI and connects to Bnovo PMS. The design combines a knowledge base, image analysis and speech transcription rather than asking a general chatbot to handle every task.</p>
+        </article>
       </div>
     </section>
-    <section class="cta" aria-labelledby="contact">
-      <h2 id="contact">Have a similar workflow?</h2>
-      <p>Tell me where requests arrive today and where your team tracks them. That’s where I’d start.</p>
-      <a class="button" href="mailto:nata@vegman.dev">Email Nata</a>
+    <section class="project-more">
+      <a class="project-link" href="/projects/">All projects</a><a class="project-link" href="/projects/b2b-research-automation/">Related project: B2B company research automation with AI</a>
     </section>
+    <!-- shared:contact -->
+<section id="contact">
+  <p class="section-label reveal"              data-i18n="contactLabel">Let's talk</p>
+  <h2 class="section-title reveal reveal-delay-1" data-i18n="contactTitle">Have a project in mind?</h2>
+  <p class="section-desc reveal reveal-delay-2"   data-i18n="contactDesc">
+    Open to freelance projects, consulting, and interesting collaboration. Drop me a message.
+  </p>
+  <div class="contact-links reveal reveal-delay-3">
+    <a href="mailto:nata@vegman.dev" class="btn btn-primary">nata@vegman.dev</a>
+    <a href="https://t.me/natroot"  class="btn btn-outline" target="_blank" rel="noopener">Telegram</a>
+    <a href="https://github.com/natavegman" class="btn btn-outline" target="_blank" rel="noopener">GitHub</a>
+  </div>
+</section>
+<!-- /shared:contact -->
   </main>
-  <footer><a href="/projects/">All projects</a><a href="/projects/b2b-research-automation/">Related project: B2B company research automation with AI</a></footer>
+  <!-- shared:footer -->
+<footer>
+  <span class="footer-mono" style="color:var(--accent)">vegman.dev</span>
+  <div role="navigation" class="footer-profiles" aria-labelledby="footer-profiles-label">
+    <span id="footer-profiles-label" data-i18n="footerProfiles">Find me on</span>
+    <ul>
+      <li><a href="https://community.n8n.io/u/nata_vegman/summary">n8n Community <span aria-hidden="true">↗</span></a></li>
+      <li><a href="https://www.behance.net/natavegman">Behance <span aria-hidden="true">↗</span></a></li>
+      <li><a href="https://www.twine.net/NataVegman">Twine <span aria-hidden="true">↗</span></a></li>
+    </ul>
+  </div>
+  <span>Natalia Vegman</span>
+  <span data-i18n="footerBuilt">Built with vanilla HTML/CSS/JS</span>
+  <span class="footer-note" data-i18n="metaNote">* Instagram is a product of Meta Platforms Inc., whose activities are banned in the Russian Federation.</span>
+</footer>
+<!-- /shared:footer -->
 </body>
 </html>

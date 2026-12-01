@@ -15,26 +15,101 @@
   <meta property="og:url" content="https://vegman.dev/ru/projects/b2b-research-automation/">
   <meta property="og:image" content="https://vegman.dev/og-image.png">
   <link rel="icon" href="/favicon.ico">
-  <link rel="stylesheet" href="/projects/style.css">
+  <!-- shared:assets -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&amp;family=Instrument+Serif:ital@0;1&amp;family=JetBrains+Mono:wght@400;500&amp;display=swap" rel="stylesheet"/>
+<link href="/theme.css?v=portfolio-projects-20261201" rel="stylesheet"/>
+<script>
+    /* тема: сохраненный выбор, иначе системная; ключ общий с блогом, как preferredLang */
+    (function(){var t;try{t=localStorage.getItem('preferredTheme')}catch(e){}
+    if(!t)t=matchMedia('(prefers-color-scheme: light)').matches?'light':'dark';
+    document.documentElement.dataset.theme=t})();
+    function toggleTheme(){var r=document.documentElement,t=r.dataset.theme==='light'?'dark':'light';
+    r.dataset.theme=t;try{localStorage.setItem('preferredTheme',t)}catch(e){}}
+  </script>
+<!-- /shared:assets -->
 </head>
 <body class="project-page">
-  <nav><a href="/ru/">VEGMAN DEV</a><a href="/ru/projects/">Все проекты</a><a href="/projects/b2b-research-automation/" lang="en" hreflang="en">English</a></nav>
+  <!-- shared:nav -->
+<nav id="navbar">
+<a class="nav-logo" href="/ru/">vegman.dev</a>
+<ul class="nav-links">
+<li><a data-i18n="navWork" href="/ru/#featured">Работы</a></li>
+<li><a data-i18n="navProjects" href="/ru/projects/">Проекты</a></li>
+<li><a data-i18n="navSkills" href="/ru/#skills">Навыки</a></li>
+<li><a data-i18n="navAbout" href="/ru/#about">Обо мне</a></li>
+<li><a data-i18n="navBlog" href="/blog/">Блог</a></li>
+<li><a data-i18n="navContact" href="#contact">Контакт</a></li>
+</ul>
+<div class="lang-switcher">
+<a class="lang-btn" data-lang="en" href="/projects/b2b-research-automation/" hreflang="en">EN</a>
+<a class="lang-btn active" data-lang="ru" href="/ru/projects/b2b-research-automation/" hreflang="ru">RU</a>
+</div>
+<button type="button" aria-label="Переключить тему" class="theme-btn" onclick="toggleTheme()">
+<svg class="sun" fill="none" stroke="currentColor" stroke-width="1.8" viewbox="0 0 24 24"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"></path></svg>
+<svg class="moon" fill="none" stroke="currentColor" stroke-width="1.8" viewbox="0 0 24 24"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"></path></svg>
+</button>
+</nav>
+<!-- /shared:nav -->
   <main>
-    <header class="intro"><div class="eyebrow">B2B-поиск · Автоматизация</div><h1>Автоматизация B2B-поиска и анализа компаний с ИИ</h1><p>Я собрала процесс, который превращает разрозненные сведения о компании в краткую справку для проверки и принятия решения.</p></header>
-    <section class="section" aria-labelledby="details">
-      <h2 id="details">Как это работает</h2>
-      <div class="grid">
-      <article class="card"><h3>Что приходилось делать вручную</h3><p>Сведения нужно было собирать из разных источников, сверять и приводить к одному формату. Для каждой новой компании эта работа повторялась.</p></article>
-      <article class="card"><h3>Что я автоматизировала</h3><p>Процесс собирает нужные данные, а ИИ помогает выделить ключевые сведения и оформить их в единую справку. Перед использованием я сверяю важные факты с источниками.</p></article>
-      <article class="card"><h3>Что изменилось</h3><p>В моей работе анализ одной компании занимал примерно 60–90 минут, теперь занимает 15–20 минут. Это оценка по рабочему процессу, а не замер на большой выборке или обещание для другого проекта.</p></article>
+    <section class="project-intro" aria-labelledby="project-title">
+      <p class="hero-eyebrow">B2B-поиск · Автоматизация</p>
+      <h1 class="section-title" id="project-title">Автоматизация B2B-поиска и анализа компаний с ИИ</h1>
+      <p class="section-desc">Я собрала процесс, который превращает разрозненные сведения о компании в краткую справку для проверки и принятия решения.</p>
+      <a class="btn btn-primary" href="#contact">Написать</a>
+    </section>
+    <section aria-labelledby="details">
+      <h2 class="section-title" id="details">Как это работает</h2>
+      <div class="projects-grid">
+        <article class="project-card">
+          <div class="project-header" aria-hidden="true"><span class="project-icon"></span></div>
+          <h3 class="project-name">Что приходилось делать вручную</h3>
+          <p class="project-desc">Сведения нужно было собирать из разных источников, сверять и приводить к одному формату. Для каждой новой компании эта работа повторялась.</p>
+        </article>
+        <article class="project-card">
+          <div class="project-header" aria-hidden="true"><span class="project-icon"></span></div>
+          <h3 class="project-name">Что я автоматизировала</h3>
+          <p class="project-desc">Процесс собирает нужные данные, а ИИ помогает выделить ключевые сведения и оформить их в единую справку. Перед использованием я сверяю важные факты с источниками.</p>
+        </article>
+        <article class="project-card">
+          <div class="project-header" aria-hidden="true"><span class="project-icon"></span></div>
+          <h3 class="project-name">Что изменилось</h3>
+          <p class="project-desc">В моей работе анализ одной компании занимал примерно 60–90 минут, теперь занимает 15–20 минут. Это оценка по рабочему процессу, а не замер на большой выборке или обещание для другого проекта.</p>
+        </article>
       </div>
     </section>
-    <section class="cta" aria-labelledby="contact">
-      <h2 id="contact">У вас похожая задача?</h2>
-      <p>Расскажите, какие данные вы собираете, где они лежат и что должно попасть в итоговую справку.</p>
-      <a class="button" href="mailto:nata@vegman.dev">Написать Нате</a>
+    <section class="project-more">
+      <a class="project-link" href="/ru/projects/">Все проекты</a><a class="project-link" href="/ru/projects/hotel-ai-assistant/">Похожий проект: ИИ-ассистент для отелей и апарт-отелей</a>
     </section>
+    <!-- shared:contact -->
+<section id="contact">
+<p class="section-label reveal" data-i18n="contactLabel">Давайте пообщаемся</p>
+<h2 class="section-title reveal reveal-delay-1" data-i18n="contactTitle">Есть проект?</h2>
+<p class="section-desc reveal reveal-delay-2" data-i18n="contactDesc">Открыта для фриланс-проектов, консалтинга и интересного сотрудничества. Напишите мне.</p>
+<div class="contact-links reveal reveal-delay-3">
+<a class="btn btn-primary" href="mailto:nata@vegman.dev">nata@vegman.dev</a>
+<a class="btn btn-outline" href="https://t.me/natroot" rel="noopener" target="_blank">Telegram</a>
+<a class="btn btn-outline" href="https://github.com/natavegman" rel="noopener" target="_blank">GitHub</a>
+</div>
+</section>
+<!-- /shared:contact -->
   </main>
-  <footer><a href="/ru/projects/">Все проекты</a><a href="/ru/projects/hotel-ai-assistant/">Похожий проект: ИИ-ассистент для отелей и апарт-отелей</a></footer>
+  <!-- shared:footer -->
+<footer>
+<span class="footer-mono" style="color:var(--accent)">vegman.dev</span>
+<div role="navigation" aria-labelledby="footer-profiles-label" class="footer-profiles">
+<span data-i18n="footerProfiles" id="footer-profiles-label">Мои профили</span>
+<ul>
+<li><a href="https://community.n8n.io/u/nata_vegman/summary">n8n Community <span aria-hidden="true">↗</span></a></li>
+<li><a href="https://www.behance.net/natavegman">Behance <span aria-hidden="true">↗</span></a></li>
+<li><a href="https://www.twine.net/NataVegman">Twine <span aria-hidden="true">↗</span></a></li>
+</ul>
+</div>
+<span>Natalia Vegman</span>
+<span data-i18n="footerBuilt">Сделано на vanilla HTML/CSS/JS</span>
+<span class="footer-note" data-i18n="metaNote"></span>
+</footer>
+<!-- /shared:footer -->
 </body>
 </html>
