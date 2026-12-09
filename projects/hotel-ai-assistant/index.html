@@ -3,15 +3,15 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>AI assistant for hotels and apart-hotels | Vegman Dev</title>
-  <meta name="description" content="A case study in building a Telegram AI assistant for hotel operations: guest questions, staff workflows, maintenance reports and Bnovo PMS integration.">
+  <title>Daily financial reporting and an AI assistant for two hotels | Vegman Dev</title>
+  <meta name="description" content="Technical case study: automated Bnovo PMS reporting for two hotels, a Telegram staff assistant and a production API incident.">
   <link rel="canonical" href="https://vegman.dev/projects/hotel-ai-assistant/">
   <link rel="alternate" hreflang="en" href="https://vegman.dev/projects/hotel-ai-assistant/">
   <link rel="alternate" hreflang="ru" href="https://vegman.dev/ru/projects/hotel-ai-assistant/">
   <link rel="alternate" hreflang="x-default" href="https://vegman.dev/projects/hotel-ai-assistant/">
   <meta property="og:type" content="website">
-  <meta property="og:title" content="AI assistant for hotels and apart-hotels">
-  <meta property="og:description" content="A case study in building a Telegram AI assistant for hotel operations: guest questions, staff workflows, maintenance reports and Bnovo PMS integration.">
+  <meta property="og:title" content="Daily financial reporting and an AI assistant for two hotels">
+  <meta property="og:description" content="Technical case study: automated Bnovo PMS reporting for two hotels, a Telegram staff assistant and a production API incident.">
   <meta property="og:url" content="https://vegman.dev/projects/hotel-ai-assistant/">
   <meta property="og:image" content="https://vegman.dev/og-image.png">
   <link rel="icon" href="/favicon.ico">
@@ -29,8 +29,9 @@
     r.dataset.theme=t;try{localStorage.setItem('preferredTheme',t)}catch(e){}}
   </script>
 <!-- /shared:assets -->
+  <link rel="stylesheet" href="/projects/hotel-ai-assistant/case.css?v=20261209">
 </head>
-<body class="project-page">
+<body class="project-page hotel-case">
   <!-- shared:nav -->
 <nav id="navbar">
   <a href="/" class="nav-logo">vegman.dev</a>
@@ -54,30 +55,51 @@
 <!-- /shared:nav -->
   <main>
     <section class="project-intro" aria-labelledby="project-title">
-      <p class="hero-eyebrow">Hospitality · AI assistant</p>
-      <h1 class="section-title" id="project-title">AI assistant for hotels and apart-hotels</h1>
-      <p class="section-desc">I designed a Telegram assistant for an apart-hotel network that helps guests get answers and staff handle requests without re-entering the same details.</p>
-      <a class="btn btn-primary" href="#contact">Get in touch</a>
+      <p class="hero-eyebrow">Production case study · Hotel operations</p>
+      <h1 class="section-title" id="project-title">Daily financial reporting and an AI assistant for two hotels</h1>
+      <p class="section-desc case-lede">A daily report took the manager 3–4 hours: they pulled Bnovo data for two properties and combined it by hand. I moved those calculations into Python and automated delivery to Telegram. Front-desk staff use the same bot to look up operating procedures.</p>
+      <ul class="case-stats"><li><strong>3–4 h</strong><span class="case-muted">to prepare one report manually</span></li><li><strong>2 properties</strong><span class="case-muted">in one report</span></li><li><strong>Daily</strong><span class="case-muted">automatic delivery</span></li></ul>
+      <a class="btn btn-primary" href="#sample-report">See the sample report</a>
     </section>
-    <section aria-labelledby="details">
-      <h2 class="section-title" id="details">How it works</h2>
-      <div class="projects-grid">
-        <article class="project-card">
-          <div class="project-header" aria-hidden="true"><span class="project-icon"></span></div>
-          <h3 class="project-name">What it handles</h3>
-          <p class="project-desc">The assistant answers common questions from a knowledge base and separates guest and staff workflows. Staff can receive reports as text, photos or voice messages.</p>
-        </article>
-        <article class="project-card">
-          <div class="project-header" aria-hidden="true"><span class="project-icon"></span></div>
-          <h3 class="project-name">How a maintenance report flows</h3>
-          <p class="project-desc">A guest flags an issue in Telegram. Voice is transcribed, photos can help identify the issue, and the assistant can create a maintenance ticket in the connected system so the team can follow up.</p>
-        </article>
-        <article class="project-card">
-          <div class="project-header" aria-hidden="true"><span class="project-icon"></span></div>
-          <h3 class="project-name">How it fits existing operations</h3>
-          <p class="project-desc">The backend uses Python and FastAPI and connects to Bnovo PMS. The design combines a knowledge base, image analysis and speech transcription rather than asking a general chatbot to handle every task.</p>
-        </article>
+    <section class="case-section" aria-labelledby="architecture">
+      <h2 class="section-title" id="architecture">One Telegram bot, two workflows</h2>
+      <p class="case-lede">Revenue data comes directly from the property management system. Answers to staff questions draw on internal procedures.</p>
+      <figure class="case-diagrams" aria-label="The diagram shows the main components and data flows.">
+        <h3 class="case-label" id="flow-0">01 / Reporting</h3>
+        <ol class="case-flow" aria-labelledby="flow-0"><li><strong>Bnovo PMS</strong><span class="case-muted">Fetch data for each property</span></li><li><strong>Python</strong><span class="case-muted">Select the prior day and calculate metrics</span></li><li><strong>Telegram</strong><span class="case-muted">Deliver the report to the manager</span></li></ol>
+        <h3 class="case-label" id="flow-1">02 / Staff procedures</h3>
+        <ol class="case-flow" aria-labelledby="flow-1"><li><strong>Telegram → FastAPI</strong><span class="case-muted">Receive and route the staff question</span></li><li><strong>ChromaDB + keyword search</strong><span class="case-muted">Retrieve relevant passages from internal documents</span></li><li><strong>GigaChat</strong><span class="case-muted">Compose an answer based on those passages</span></li></ol>
+      </figure>
+      <p class="case-muted case-body">The application has predefined workflows for critical procedures. When a Bnovo query needs dates or a booking number, the assistant asks for the missing information before continuing.</p>
+    </section>
+    <section class="case-section" aria-labelledby="sample-report">
+      <h2 class="section-title" id="sample-report">What the manager sees</h2>
+      <p class="case-muted">Illustrative mock-up. Property names, figures, and message layout are fictional.</p>
+      <div class="case-split">
+        <div class="case-panel">
+          <table class="case-table">
+            <caption class="case-label">Telegram · yesterday’s report</caption>
+            <thead><tr><th scope="col">Property</th><th scope="col">Occupied</th><th scope="col">Room revenue</th><th scope="col">ADR</th></tr></thead>
+            <tbody><tr><th scope="row">Hotel A</th><td>11 / 14</td><td>RUB 55,000</td><td>RUB 5,000</td></tr><tr><th scope="row">Hotel B</th><td>7 / 10</td><td>RUB 35,000</td><td>RUB 5,000</td></tr></tbody>
+            <tfoot><tr><th scope="row">Total</th><td>18 / 24</td><td>RUB 90,000</td><td>RUB 5,000</td></tr></tfoot>
+          </table>
+          <p class="case-muted">Occupancy: 18 / 24 = 75%. ADR (average daily room rate): RUB 90,000 / 18 = RUB 5,000. This simplified example contains no client data.</p>
+        </div>
+        <div class="case-panel">
+          <h3 class="project-name">What if a staff member asks a question?</h3>
+          <p class="phone-bubble user">What should I check if a guest can’t open their door?</p>
+          <p class="phone-bubble bot">Confirm the room number and check that the booking is active. Then open the on-duty administrator’s procedure for that lock type.</p>
+          <p class="case-muted">Illustrative answer based on a fictional procedure. The live system uses the hotels’ internal instructions.</p>
+        </div>
       </div>
+    </section>
+    <section class="case-section" aria-labelledby="incident">
+      <h2 class="section-title" id="incident">What broke after launch</h2>
+      <ol class="case-fault"><li><strong>00:01</strong><span class="case-muted">The report originally ran just after midnight.</span></li><li><strong>HTTP 502</strong><span class="case-muted">One property was missing from the report on two nights because Bnovo returned an error.</span></li><li><strong>00:20</strong><span class="case-muted">I moved the scheduled run, added retries and re-authentication when needed, and preserved the reporting period: the full previous day.</span></li></ol>
+    </section>
+    <section class="case-section" aria-labelledby="result">
+      <h2 class="section-title" id="result">What I built and how we checked it</h2>
+      <div class="case-body"><p>I designed both workflows, wrote the Python and FastAPI backend, integrated Bnovo, built the knowledge base and Telegram bot, set the schedule, and deployed the service on Selectel.</p><p>The initial report was working by the end of May 2026. By June, the daily report for both properties ran automatically. The manager compared the figures with the manual report; Telegram and run logs were used to verify delivery.</p></div>
     </section>
     <section class="project-more">
       <a class="project-link" href="/projects/">All projects</a><a class="project-link" href="/projects/b2b-research-automation/">Related project: B2B company research automation with AI</a>
