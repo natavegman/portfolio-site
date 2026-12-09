@@ -1,0 +1,28 @@
+.b2b-case .case-section{padding-block:clamp(2.4rem,7vw,5.5rem)}
+.b2b-case .case-lede{max-width:720px}
+.b2b-case .case-stats,.b2b-case .case-flow,.b2b-case .case-fault{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;list-style:none;padding:0;margin:1.25rem 0 1.75rem}
+.b2b-case .case-stats>li,.b2b-case .case-flow>li,.b2b-case .case-fault>li,.b2b-case .case-panel{padding:clamp(.9rem,2.8vw,1.35rem);border:1px solid var(--border);background:var(--card-bg);border-radius:16px;min-width:0}
+.b2b-case .case-stats strong{display:block;color:var(--accent);font-size:clamp(1.4rem,3.4vw,2.4rem);line-height:1.15;margin-bottom:.45rem}
+.b2b-case .case-flow>li{position:relative}
+.b2b-case .case-flow>li+li::before{content:"→";position:absolute;left:-15px;top:50%;line-height:1;transform:translateY(-50%);background:var(--bg);color:var(--accent-2)}
+.b2b-case .case-label{color:var(--accent-2);font-family:"JetBrains Mono",monospace;letter-spacing:.08em;font-size:.8rem}
+.b2b-case .case-muted{color:var(--muted);font-size:.94rem}
+.b2b-case .case-split{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:1rem;margin-top:.9rem;align-items:start}
+.b2b-case .case-panel p{margin:.65rem 0 0}
+.b2b-case .case-panel h3{margin-bottom:.75rem}
+.b2b-case .case-diagrams{margin:0}
+.b2b-case .case-body{max-width:760px}
+.b2b-case .case-body p+p{margin-top:.9rem}
+@media(max-width:730px){.b2b-case .case-stats,.b2b-case .case-flow,.b2b-case .case-fault,.b2b-case .case-split{grid-template-columns:1fr}.b2b-case .case-flow>li+li::before{content:"↓";top:-14px;left:1rem;transform:none}.b2b-case .case-table{font-size:.79rem}.b2b-case .case-table th,.b2b-case .case-table td{padding:.55rem .2rem}}
+
+.b2b-case .case-stats{grid-template-columns:repeat(2,minmax(0,1fr));max-width:670px}
+.b2b-case .case-flow{grid-template-columns:repeat(4,minmax(0,1fr))}
+.b2b-case .case-findings{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:1.15rem 0}
+.b2b-case .case-findings dt{margin-top:.6rem;font-size:.8rem;color:var(--accent-2)}
+.b2b-case .case-findings dd{margin:0;color:var(--muted)}
+.b2b-case .case-output,.b2b-case .case-checks{padding-left:1.2rem}
+.b2b-case .case-output li,.b2b-case .case-checks li{margin:.55rem 0}
+@media(max-width:730px){.b2b-case .case-flow,.b2b-case .case-findings{grid-template-columns:1fr}}
+
+.b2b-case .project-intro .btn{margin-top:1.3rem}
+.b2b-case .case-flow strong{display:block;margin-bottom:.3rem}

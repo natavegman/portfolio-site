@@ -3,15 +3,15 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>B2B company research automation with AI | Vegman Dev</title>
-  <meta name="description" content="How I used AI and automation to cut the time needed to research one B2B company from about 60–90 minutes to 15–20 minutes.">
+  <title>B2B prospect research for AI consulting | Vegman Dev</title>
+  <meta name="description" content="Technical case study of B2B prospect research for AI consulting: jobs and financial filings, prospect qualification, and a synthetic evidence brief.">
   <link rel="canonical" href="https://vegman.dev/projects/b2b-research-automation/">
   <link rel="alternate" hreflang="en" href="https://vegman.dev/projects/b2b-research-automation/">
   <link rel="alternate" hreflang="ru" href="https://vegman.dev/ru/projects/b2b-research-automation/">
   <link rel="alternate" hreflang="x-default" href="https://vegman.dev/projects/b2b-research-automation/">
   <meta property="og:type" content="website">
-  <meta property="og:title" content="B2B company research automation with AI">
-  <meta property="og:description" content="How I used AI and automation to cut the time needed to research one B2B company from about 60–90 minutes to 15–20 minutes.">
+  <meta property="og:title" content="B2B prospect research for AI consulting">
+  <meta property="og:description" content="Technical case study of B2B prospect research for AI consulting: jobs and financial filings, prospect qualification, and a synthetic evidence brief.">
   <meta property="og:url" content="https://vegman.dev/projects/b2b-research-automation/">
   <meta property="og:image" content="https://vegman.dev/og-image.png">
   <link rel="icon" href="/favicon.ico">
@@ -29,8 +29,9 @@
     r.dataset.theme=t;try{localStorage.setItem('preferredTheme',t)}catch(e){}}
   </script>
 <!-- /shared:assets -->
+  <link rel="stylesheet" href="/projects/b2b-research-automation/case.css?v=20261209">
 </head>
-<body class="project-page">
+<body class="project-page b2b-case">
   <!-- shared:nav -->
 <nav id="navbar">
   <a href="/" class="nav-logo">vegman.dev</a>
@@ -54,30 +55,31 @@
 <!-- /shared:nav -->
   <main>
     <section class="project-intro" aria-labelledby="project-title">
-      <p class="hero-eyebrow">B2B research · Workflow automation</p>
-      <h1 class="section-title" id="project-title">B2B company research automation with AI</h1>
-      <p class="section-desc">I built an AI-assisted workflow that turns scattered company information into a brief you can review and use in a B2B decision.</p>
-      <a class="btn btn-primary" href="#contact">Get in touch</a>
+      <p class="hero-eyebrow">B2B research · Technical case study</p>
+      <h1 class="section-title" id="project-title">B2B prospect research for AI consulting</h1>
+      <p class="section-desc case-lede">I built a research workflow for a consulting team looking for prospects among apparel and footwear brands. Each brief gave the team verified facts, a working hypothesis, and a question for the first conversation.</p>
+      <ul class="case-stats"><li><strong>60–90 min</strong>Manual</li><li><strong>15–20 min</strong>Workflow + review</li></ul>
+      <p class="case-muted case-body">Working estimate per company: 60–90 minutes manually, 15–20 minutes using the workflow and review. The first batch delivered four reviewed briefs to the team.</p>
+      <a class="btn btn-primary" href="#sample-brief">See a sample brief</a>
     </section>
-    <section aria-labelledby="details">
-      <h2 class="section-title" id="details">How it works</h2>
-      <div class="projects-grid">
-        <article class="project-card">
-          <div class="project-header" aria-hidden="true"><span class="project-icon"></span></div>
-          <h3 class="project-name">The manual work</h3>
-          <p class="project-desc">Research meant gathering information from separate sources, comparing it and putting it into one consistent format. The work repeated for every company.</p>
-        </article>
-        <article class="project-card">
-          <div class="project-header" aria-hidden="true"><span class="project-icon"></span></div>
-          <h3 class="project-name">What I automated</h3>
-          <p class="project-desc">The workflow gathers relevant information, uses AI to extract and structure it, and prepares a standard company brief. I review the result against the sources and verify key facts before using it.</p>
-        </article>
-        <article class="project-card">
-          <div class="project-header" aria-hidden="true"><span class="project-icon"></span></div>
-          <h3 class="project-name">What changed</h3>
-          <p class="project-desc">In my workflow, researching one company went from about 60–90 minutes to 15–20 minutes. These are practical estimates per company, not a benchmark or a promise for a new project.</p>
-        </article>
-      </div>
+    <section class="case-section" aria-labelledby="workflow">
+      <h2 class="section-title" id="workflow">From a prospect list to a reviewed brief</h2>
+      <ol class="case-flow"><li><strong>01 · Criteria</strong><span class="case-muted">Define the segment and qualification criteria before searching.</span></li><li><strong>02 · Sources</strong><span class="case-muted">Gather the public website, social media, job postings, registry records and financial filings.</span></li><li><strong>03 · Matching</strong><span class="case-muted">Link the brand to the legal entity. AI structures the evidence into fact, link, date and hypothesis.</span></li><li><strong>04 · Human review</strong><span class="case-muted">Recheck that the job posting is recent and the filing belongs to the right entity. Assemble the brief for the team.</span></li></ol>
+    </section>
+    <section class="case-section" aria-labelledby="sample-brief">
+      <h2 class="section-title" id="sample-brief">How a job posting becomes a discovery question</h2>
+      <p class="case-muted">Synthetic example. The brand, postings, figures and all other data are fictional.</p>
+      <div class="case-panel"><h3 class="project-name">Input: a fictional brand, Northern Line</h3><p>An apparel producer. The question is whether there is a concrete reason to offer an operational review.</p></div>
+      <div class="case-findings"><article class="case-panel"><h3 class="project-name">Website and social channels</h3><dl><dt>Observation</dt><dd>An online store and three physical locations. Social channels link to the online store.</dd><dt>Interpretation</dt><dd>Sales channels are visible. Staff workload remains unknown.</dd></dl></article><article class="case-panel"><h3 class="project-name">Job postings</h3><dl><dt>Observation</dt><dd>Recent openings for a marketplace manager and a returns coordinator.</dd><dt>Interpretation</dt><dd>Ask how the team reconciles orders and returns across channels.</dd></dl></article><article class="case-panel"><h3 class="project-name">Registry and financial filings</h3><dl><dt>Observation</dt><dd>The legal entity matches. In this example, revenue grew from RUB 120 million to RUB 156 million in a year, or 30%.</dd><dt>Interpretation</dt><dd>Growth provides context about scale. Budget and the need for automation require a separate conversation.</dd></dl></article></div>
+      <div class="case-panel case-body"><h3 class="project-name">What the team received</h3><ul class="case-output"><li>Segment: retail apparel brand</li><li>Signal: new marketplace and returns roles</li><li>Hypothesis: reconciling orders and returns across channels may take time</li><li>Opening question: “How do you reconcile returns across stores, your website and marketplaces today?”</li><li>Status: suitable for initial discovery; interest not yet confirmed</li></ul></div>
+    </section>
+    <section class="case-section" aria-labelledby="review">
+      <h2 class="section-title" id="review">What makes a brief ready to use</h2>
+      <ul class="case-checks case-body"><li>Keep a source and date for each key claim.</li><li>Hiring is an observable signal; confirm the operational issue in conversation.</li><li>Mark financial data or legal-entity matches as unconfirmed when the evidence is missing.</li><li>The outcome was four delivered briefs. Meeting and sales counts are outside that result.</li></ul>
+    </section>
+    <section class="case-section" aria-labelledby="contribution">
+      <h2 class="section-title" id="contribution">What I built</h2>
+      <p class="case-body">I turned the consulting team's requirements into qualification criteria, built the search and evidence review workflow, designed the brief template, and personally reviewed the first batch. The workflow supports research and call preparation; it does not send bulk outreach.</p>
     </section>
     <section class="project-more">
       <a class="project-link" href="/projects/">All projects</a><a class="project-link" href="/projects/hotel-ai-assistant/">Related project: AI assistant for hotels and apart-hotels</a>

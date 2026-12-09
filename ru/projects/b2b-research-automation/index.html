@@ -3,15 +3,15 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Автоматизация B2B-поиска и анализа компаний с ИИ | Vegman Dev</title>
-  <meta name="description" content="Как я автоматизировала сбор и анализ данных о B2B-компаниях и сократила время работы с 60–90 до 15–20 минут на компанию.">
+  <title>B2B-поиск клиентов для AI-консалтинга | Vegman Dev</title>
+  <meta name="description" content="Технический кейс B2B-поиска для AI-консалтинга: вакансии, финансовая отчётность, квалификация компаний и пример проверенной карточки.">
   <link rel="canonical" href="https://vegman.dev/ru/projects/b2b-research-automation/">
   <link rel="alternate" hreflang="en" href="https://vegman.dev/projects/b2b-research-automation/">
   <link rel="alternate" hreflang="ru" href="https://vegman.dev/ru/projects/b2b-research-automation/">
   <link rel="alternate" hreflang="x-default" href="https://vegman.dev/projects/b2b-research-automation/">
   <meta property="og:type" content="website">
-  <meta property="og:title" content="Автоматизация B2B-поиска и анализа компаний с ИИ">
-  <meta property="og:description" content="Как я автоматизировала сбор и анализ данных о B2B-компаниях и сократила время работы с 60–90 до 15–20 минут на компанию.">
+  <meta property="og:title" content="B2B-поиск клиентов для AI-консалтинга">
+  <meta property="og:description" content="Технический кейс B2B-поиска для AI-консалтинга: вакансии, финансовая отчётность, квалификация компаний и пример проверенной карточки.">
   <meta property="og:url" content="https://vegman.dev/ru/projects/b2b-research-automation/">
   <meta property="og:image" content="https://vegman.dev/og-image.png">
   <link rel="icon" href="/favicon.ico">
@@ -29,8 +29,9 @@
     r.dataset.theme=t;try{localStorage.setItem('preferredTheme',t)}catch(e){}}
   </script>
 <!-- /shared:assets -->
+  <link rel="stylesheet" href="/projects/b2b-research-automation/case.css?v=20261209">
 </head>
-<body class="project-page">
+<body class="project-page b2b-case">
   <!-- shared:nav -->
 <nav id="navbar">
 <a class="nav-logo" href="/ru/">vegman.dev</a>
@@ -54,30 +55,31 @@
 <!-- /shared:nav -->
   <main>
     <section class="project-intro" aria-labelledby="project-title">
-      <p class="hero-eyebrow">B2B-поиск · Автоматизация</p>
-      <h1 class="section-title" id="project-title">Автоматизация B2B-поиска и анализа компаний с ИИ</h1>
-      <p class="section-desc">Я собрала процесс, который превращает разрозненные сведения о компании в краткую справку для проверки и принятия решения.</p>
-      <a class="btn btn-primary" href="#contact">Написать</a>
+      <p class="hero-eyebrow">B2B-поиск · Технический кейс</p>
+      <h1 class="section-title" id="project-title">B2B-поиск клиентов для AI-консалтинга</h1>
+      <p class="section-desc case-lede">Для консалтинговой команды я собрала конвейер поиска потенциальных клиентов среди брендов одежды и обуви. На выходе команда получала карточку с подтверждёнными фактами, рабочей гипотезой и вопросом для первой встречи.</p>
+      <ul class="case-stats"><li><strong>60–90 минут</strong>Вручную</li><li><strong>15–20 минут</strong>С конвейером</li></ul>
+      <p class="case-muted case-body">Рабочая оценка времени на одну компанию: 60–90 минут вручную, 15–20 минут с пайплайном и проверкой. Первая партия: четыре проверенные карточки переданы команде.</p>
+      <a class="btn btn-primary" href="#sample-brief">Посмотреть пример карточки</a>
     </section>
-    <section aria-labelledby="details">
-      <h2 class="section-title" id="details">Как это работает</h2>
-      <div class="projects-grid">
-        <article class="project-card">
-          <div class="project-header" aria-hidden="true"><span class="project-icon"></span></div>
-          <h3 class="project-name">Что приходилось делать вручную</h3>
-          <p class="project-desc">Сведения нужно было собирать из разных источников, сверять и приводить к одному формату. Для каждой новой компании эта работа повторялась.</p>
-        </article>
-        <article class="project-card">
-          <div class="project-header" aria-hidden="true"><span class="project-icon"></span></div>
-          <h3 class="project-name">Что я автоматизировала</h3>
-          <p class="project-desc">Процесс собирает нужные данные, а ИИ помогает выделить ключевые сведения и оформить их в единую справку. Перед использованием я сверяю важные факты с источниками.</p>
-        </article>
-        <article class="project-card">
-          <div class="project-header" aria-hidden="true"><span class="project-icon"></span></div>
-          <h3 class="project-name">Что изменилось</h3>
-          <p class="project-desc">В моей работе анализ одной компании занимал примерно 60–90 минут, теперь занимает 15–20 минут. Это оценка по рабочему процессу, а не замер на большой выборке или обещание для другого проекта.</p>
-        </article>
-      </div>
+    <section class="case-section" aria-labelledby="workflow">
+      <h2 class="section-title" id="workflow">От входного списка до проверенной карточки</h2>
+      <ol class="case-flow"><li><strong>01 · Критерии</strong><span class="case-muted">Выбираю сегмент и признаки, по которым стоит рассматривать компанию для консультации.</span></li><li><strong>02 · Источники</strong><span class="case-muted">Публичный сайт, соцсети, вакансии на HH, реестры и история финансовой отчётности.</span></li><li><strong>03 · Сопоставление</strong><span class="case-muted">Связываю бренд с юрлицом. ИИ структурирует материалы: факт, ссылка, дата, гипотеза.</span></li><li><strong>04 · Ручная проверка</strong><span class="case-muted">Перепроверяю, что вакансия свежая, а отчётность относится к нужному юрлицу. Собираю итоговую карточку для команды.</span></li></ol>
+    </section>
+    <section class="case-section" aria-labelledby="sample-brief">
+      <h2 class="section-title" id="sample-brief">Как из вакансии получается вопрос к собственнику</h2>
+      <p class="case-muted">Синтетический пример. Бренд, вакансии, суммы и остальные данные вымышлены.</p>
+      <div class="case-panel"><h3 class="project-name">Вход: вымышленный бренд «Северная линия»</h3><p>Производитель одежды. Нужно понять, есть ли конкретный повод предложить диагностику процессов.</p></div>
+      <div class="case-findings"><article class="case-panel"><h3 class="project-name">Сайт и соцсети</h3><dl><dt>Наблюдение</dt><dd>На сайте интернет-магазин и три офлайн-точки; соцсети ведут трафик на сайт.</dd><dt>Вывод</dt><dd>Известны каналы продаж. Нагрузка на команду по этим данным неизвестна.</dd></dl></article><article class="case-panel"><h3 class="project-name">Вакансии</h3><dl><dt>Наблюдение</dt><dd>Свежие объявления: менеджер маркетплейсов и координатор возвратов.</dd><dt>Вывод</dt><dd>Есть повод спросить, как команда сводит заказы и возвраты по каналам.</dd></dl></article><article class="case-panel"><h3 class="project-name">Реестр и отчётность</h3><dl><dt>Наблюдение</dt><dd>Сверка юрлица подтвердила, что отчётность относится к нужной компании. В примере выручка выросла со 120 до 156 млн ₽ за год, на 30%.</dd><dt>Вывод</dt><dd>Рост оборота подтверждает масштаб в этом примере. Бюджет и потребность в автоматизации выясняем отдельно.</dd></dl></article></div>
+      <div class="case-panel case-body"><h3 class="project-name">Что получала команда</h3><ul class="case-output"><li>Сегмент: розничный бренд одежды</li><li>Сигнал: появились роли вокруг маркетплейсов и возвратов</li><li>Гипотеза: сверка заказов и возвратов между каналами может занимать время</li><li>Первый вопрос: «Как сейчас сводите возвраты по магазину, сайту и маркетплейсам?»</li><li>Статус: подходит для первичной беседы, интерес ещё не подтверждён</li></ul></div>
+    </section>
+    <section class="case-section" aria-labelledby="review">
+      <h2 class="section-title" id="review">Что отличает проверенную карточку от списка лидов</h2>
+      <ul class="case-checks case-body"><li>По каждому ключевому утверждению есть источник и дата.</li><li>Вакансия говорит о найме; операционную проблему проверяем на разговоре.</li><li>Если финансовые данные недоступны или бренд не удалось связать с юрлицом, ставлю «не подтверждено».</li><li>Результат этапа: четыре переданные карточки. Количество встреч и продаж в этот результат не входит.</li></ul>
+    </section>
+    <section class="case-section" aria-labelledby="contribution">
+      <h2 class="section-title" id="contribution">Что я сделала</h2>
+      <p class="case-body">Я перевела требования консалтинговой команды в критерии отбора, собрала процесс поиска и сверки источников, подготовила шаблон карточки и лично проверила первую партию. Конвейер помогает исследовать компании и готовиться к разговору; массовую рассылку он не запускает.</p>
     </section>
     <section class="project-more">
       <a class="project-link" href="/ru/projects/">Все проекты</a><a class="project-link" href="/ru/projects/hotel-ai-assistant/">Похожий проект: ИИ-ассистент для отелей и апарт-отелей</a>
