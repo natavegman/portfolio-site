@@ -2,3 +2,4 @@ User-agent: *
 Allow: /
 
 Sitemap: https://vegman.dev/sitemap.xml
+Sitemap: https://vegman.dev/sitemap-projects.xml
