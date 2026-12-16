@@ -124,17 +124,17 @@
 <section id="featured">
 <p class="section-label reveal" data-i18n="featLabel">Ключевой проект</p>
 <h2 class="section-title reveal reveal-delay-1" data-i18n-html="featTitle">AI-ассистент<br/>сети апарт-отелей</h2>
-<p class="section-desc reveal reveal-delay-2" data-i18n="featDesc">Ежедневный отчёт из Bnovo по двум мини-отелям занимал у управляющего 3–4 часа. Теперь он автоматически приходит в Telegram. Там же сотрудники могут искать ответы по внутренним регламентам.</p>
+<p class="section-desc reveal reveal-delay-2" data-i18n="featDesc">Управляющий тратил 3–4 часа на ежедневную сводку Bnovo по двум мини-отелям. Я автоматизировала доставку отчёта в Telegram и добавила поиск по внутренним регламентам.</p>
 <div class="featured-card">
 <!-- Visual mockup -->
 <div class="feat-visual reveal reveal-delay-1">
 <div class="feat-visual-inner">
 <div class="phone-frame">
 <div class="phone-screen-top"></div>
-<div class="phone-bubble bot" data-i18n="phoneBotMsg1">Здравствуйте! Чем могу помочь?</div>
-<div class="phone-bubble user" data-i18n="phoneUserMsg">В номере 315 сломан кондиционер</div>
-<div class="phone-bubble img-bubble" data-i18n="phoneAnalyzing">Обрабатываю заявку...</div>
-<div class="phone-bubble bot" data-i18n="phoneBotMsg2">Тикет в CRM создан. Мастер через 20 мин.</div>
+<div class="phone-bubble bot" data-i18n="phoneBotMsg1">Пример · вымышленные данные</div>
+<div class="phone-bubble user" data-i18n="phoneUserMsg">Покажи сводку по двум отелям.</div>
+<div class="phone-bubble img-bubble" data-i18n="phoneAnalyzing">Ежедневная сводка Bnovo</div>
+<div class="phone-bubble bot" data-i18n="phoneBotMsg2">Занято 18 из 24 номеров. Выручка по номерам: 90 000 ₽.</div>
 <div class="phone-dots">
 <div class="phone-dot active"></div>
 <div class="phone-dot"></div>
@@ -142,24 +142,24 @@
 </div>
 </div>
 </div>
-<div class="feat-tag" data-i18n="featTag1">RAG + Vision</div>
+<div class="feat-tag" data-i18n="featTag1">Отчётность + RAG</div>
 <div class="feat-tag" data-i18n="featTag2">Bnovo PMS</div>
 </div>
 <!-- Content -->
 <div class="feat-content reveal reveal-delay-2">
 <div class="feat-stack">
 <span class="tech-tag">Python / FastAPI</span>
-<span class="tech-tag">GigaChat / GPT-4o Vision</span>
+<span class="tech-tag">GigaChat</span>
 <span class="tech-tag">ChromaDB / RAG</span>
 <span class="tech-tag">Bnovo PMS API</span>
-<span class="tech-tag">Yandex SpeechKit</span>
+<span class="tech-tag">Telegram Bot API</span>
 <span class="tech-tag">Docker</span>
 </div>
 <div class="feat-highlights">
-<div class="highlight-item" data-i18n="featH1">Асинхронный FastAPI-бэкенд с нативной интеграцией Bnovo PMS API; раздельные промпт-режимы для персонала и гостей.</div>
-<div class="highlight-item" data-i18n="featH2">Computer Vision (GPT-4o / GigaChat Vision) авто-детектирует дефекты оборудования по фото и создает тикеты в CRM.</div>
-<div class="highlight-item" data-i18n="featH3">Yandex SpeechKit транскрибирует нативные OGG OPUS сообщения in-memory - без нагрузки на CPU сервера.</div>
-<div class="highlight-item" data-i18n="featH4">Полный стек безопасности: Docker Compose, Row-Level Security, валидация Telegram-токена, Kill Switch MAINTENANCE_MODE.</div>
+<div class="highlight-item" data-i18n="featH1">Python и FastAPI собирали данные Bnovo и рассчитывали ежедневные показатели.</div>
+<div class="highlight-item" data-i18n="featH2">В Telegram приходила сводка по загрузке, выручке от номеров и средней цене номера.</div>
+<div class="highlight-item" data-i18n="featH3">ChromaDB и поиск по словам подбирали нужные регламенты, а GigaChat формулировал ответ.</div>
+<div class="highlight-item" data-i18n="featH4">Управляющий сверял цифры с ручной сводкой; доставку проверяли в Telegram и по журналу запусков.</div>
 </div>
 <p><a class="project-link" data-i18n="hotelCaseLink" href="/ru/projects/hotel-ai-assistant/">Читать кейс ИИ-ассистента для отелей ↗</a></p>
 </div>
@@ -585,16 +585,16 @@
       scrollHint: 'scroll',
       featLabel: 'Featured project',
       featTitle: 'Apart-Hotel<br />AI Assistant',
-      featDesc: 'A daily Bnovo report for two mini-hotels used to take the manager 3–4 hours to compile. Now it arrives automatically in Telegram. The same assistant helps staff find answers in internal procedures.',
-      phoneBotMsg1: 'Welcome! How can I assist you today?',
-      phoneUserMsg: 'AC in room 315 is broken',
-      phoneAnalyzing: 'Analyzing report...',
-      phoneBotMsg2: 'Ticket created in CRM. Technician arrives in 20 min.',
-      featTag1: 'RAG + Vision', featTag2: 'Bnovo PMS',
-      featH1: 'Async FastAPI backend natively integrated with Bnovo PMS API; separate prompt modes for Staff and Guest sessions.',
-      featH2: 'Computer Vision (GPT-4o / GigaChat Vision) auto-detects equipment defects from photos and creates urgent CRM maintenance tickets.',
-      featH3: 'Yandex SpeechKit transcribes native OGG OPUS voice messages in-memory - no CPU bottleneck on the server.',
-      featH4: 'Full security stack: Docker Compose, Row-Level Security, Telegram webhook token validation, MAINTENANCE_MODE kill switch.',
+      featDesc: 'A daily Bnovo report for two mini-hotels used to take the manager 3–4 hours. I automated report delivery to Telegram and added search across internal procedures.',
+      phoneBotMsg1: 'Example · fictional data',
+      phoneUserMsg: 'Show the report for both hotels.',
+      phoneAnalyzing: 'Daily Bnovo report',
+      phoneBotMsg2: '18 of 24 rooms occupied. Room revenue: RUB 90,000.',
+      featTag1: 'Reporting + RAG', featTag2: 'Bnovo PMS',
+      featH1: 'Python and FastAPI pulled Bnovo data and calculated the daily figures.',
+      featH2: 'The report combined occupancy, room revenue and average daily rate in Telegram.',
+      featH3: 'ChromaDB and keyword search retrieved relevant procedures for answers drafted with GigaChat.',
+      featH4: 'The manager checked figures against the manual report; Telegram and run logs confirmed delivery.',
       projLabel: 'More projects', projTitle: "Things I've built",
       projDesc: 'A selection of tools and systems across different domains.',
       p1Type: 'Analytics / ETL', p1Name: 'Fisheries DWH & Analytics Platform',
@@ -679,16 +679,16 @@
       scrollHint: 'листай',
       featLabel: 'Ключевой проект',
       featTitle: 'AI-ассистент<br />сети апарт-отелей',
-      featDesc: 'Ежедневный отчёт из Bnovo по двум мини-отелям занимал у управляющего 3–4 часа. Теперь он автоматически приходит в Telegram. Там же сотрудники могут искать ответы по внутренним регламентам.',
-      phoneBotMsg1: 'Здравствуйте! Чем могу помочь?',
-      phoneUserMsg: 'В номере 315 сломан кондиционер',
-      phoneAnalyzing: 'Обрабатываю заявку...',
-      phoneBotMsg2: 'Тикет в CRM создан. Мастер через 20 мин.',
-      featTag1: 'RAG + Vision', featTag2: 'Bnovo PMS',
-      featH1: 'Асинхронный FastAPI-бэкенд с нативной интеграцией Bnovo PMS API; раздельные промпт-режимы для персонала и гостей.',
-      featH2: 'Computer Vision (GPT-4o / GigaChat Vision) авто-детектирует дефекты оборудования по фото и создает тикеты в CRM.',
-      featH3: 'Yandex SpeechKit транскрибирует нативные OGG OPUS сообщения in-memory - без нагрузки на CPU сервера.',
-      featH4: 'Полный стек безопасности: Docker Compose, Row-Level Security, валидация Telegram-токена, Kill Switch MAINTENANCE_MODE.',
+      featDesc: 'Управляющий тратил 3–4 часа на ежедневную сводку Bnovo по двум мини-отелям. Я автоматизировала доставку отчёта в Telegram и добавила поиск по внутренним регламентам.',
+      phoneBotMsg1: 'Пример · вымышленные данные',
+      phoneUserMsg: 'Покажи сводку по двум отелям.',
+      phoneAnalyzing: 'Ежедневная сводка Bnovo',
+      phoneBotMsg2: 'Занято 18 из 24 номеров. Выручка по номерам: 90 000 ₽.',
+      featTag1: 'Отчётность + RAG', featTag2: 'Bnovo PMS',
+      featH1: 'Python и FastAPI собирали данные Bnovo и рассчитывали ежедневные показатели.',
+      featH2: 'В Telegram приходила сводка по загрузке, выручке от номеров и средней цене номера.',
+      featH3: 'ChromaDB и поиск по словам подбирали нужные регламенты, а GigaChat формулировал ответ.',
+      featH4: 'Управляющий сверял цифры с ручной сводкой; доставку проверяли в Telegram и по журналу запусков.',
       projLabel: 'Еще проекты', projTitle: 'Что я построила',
       projDesc: 'Инструменты и системы из разных предметных областей.',
       p1Type: 'Аналитика / ETL', p1Name: 'DWH и аналитика рыбной отрасли',
