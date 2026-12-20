@@ -21,6 +21,10 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://vegman.dev/en/blog/"/>
   </url>
   <url>
+    <loc>https://vegman.dev/blog/rag-kak-proverit-primenimost-instrukcii/</loc>
+    <lastmod>2026-12-20T07:10:08Z</lastmod>
+  </url>
+  <url>
     <loc>https://vegman.dev/blog/myfamilytree-document-evidence/</loc>
     <lastmod>2026-11-16T15:15:12Z</lastmod>
   </url>
@@ -592,6 +596,4 @@
     <xhtml:link rel="alternate" hreflang="ru" href="https://vegman.dev/blog/ot-koda-k-arhitekture-ii-sistem/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://vegman.dev/en/blog/ot-koda-k-arhitekture-ii-sistem/"/>
   </url>
-  <url><loc>https://vegman.dev/projects/myfamilytree/</loc><lastmod>2026-11-18</lastmod></url>
-  <url><loc>https://vegman.dev/ru/projects/myfamilytree/</loc><lastmod>2026-11-18</lastmod></url>
 </urlset>

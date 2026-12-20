@@ -1,5 +1,19 @@
 [
  {
+  "slug": "rag-kak-proverit-primenimost-instrukcii",
+  "date": "2026-12-20",
+  "title_ru": "Бот перепутал категории гостей. Как проверить поиск по регламенту",
+  "title_en": "",
+  "excerpt_ru": "Администратор спросил, как зарегистрировать иностранного гостя. Гостиничный бот подробно пересказал инструкцию для граждан РФ. Чтобы понять, откуда взялась ошибка, откройте фрагмен...",
+  "excerpt_en": "",
+  "tag": "Case study",
+  "page_id": "43b56113-c26d-812a-83ac-fbed9915788c",
+  "has_en": false,
+  "modified": "2026-12-20T07:10:08Z",
+  "text_hash": "20d80cff0eeadc22",
+  "approval_version": "57bdf4e74237cb762d35c4cb88acc89e49b21a4bb78ddabd821e2469c321bc30"
+ },
+ {
   "slug": "myfamilytree-document-evidence",
   "date": "2026-11-16",
   "title_ru": "MyFamilyTree: найденный документ еще нужно проверить",

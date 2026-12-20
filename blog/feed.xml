@@ -5,6 +5,13 @@
   <description>Инженерные заметки о внедрении ИИ в бизнес-процессы: архитектура, агенты, интеграции, стоимость решений.</description>
   <language>ru</language>
   <item>
+    <title>Бот перепутал категории гостей. Как проверить поиск по регламенту</title>
+    <link>https://vegman.dev/blog/rag-kak-proverit-primenimost-instrukcii/</link>
+    <guid>https://vegman.dev/blog/rag-kak-proverit-primenimost-instrukcii/</guid>
+    <pubDate>Sun, 20 Dec 2026 09:00:00 +0000</pubDate>
+    <description>Администратор спросил, как зарегистрировать иностранного гостя. Гостиничный бот подробно пересказал инструкцию для граждан РФ. Чтобы понять, откуда взялась ошибка, откройте фрагмен...</description>
+  </item>
+  <item>
     <title>MyFamilyTree: найденный документ еще нужно проверить</title>
     <link>https://vegman.dev/blog/myfamilytree-document-evidence/</link>
     <guid>https://vegman.dev/blog/myfamilytree-document-evidence/</guid>
